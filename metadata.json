@@ -1,0 +1,6 @@
+{
+  "name": "MPI Pewarisan Sifat & Bioteknologi — SMPN 10 Jember",
+  "description": "Media Pembelajaran Interaktif IPA Kelas 9 Fase D tentang Pewarisan Sifat dan Bioteknologi untuk SMP Negeri 10 Jember, lengkap dengan simulasi Mendel, laboratorium fermentasi lokal, storyboard presentasi 16:9, ekspor HTML mandiri, dan laporan PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
